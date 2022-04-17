@@ -1,4 +1,4 @@
-https://github.com/CBNU-A-S/algorithm-study/pull/17/commits/f4b4dcf7b4a27515e9e53b2102ce703b066ad397를 예시로 들어서 설명하겠습니다.
+[5주차 과제 - 정수 삼각형 문제의 소스 코드](https://github.com/CBNU-A-S/algorithm-study/pull/17/commits/f4b4dcf7b4a27515e9e53b2102ce703b066ad397)를 예시로 들어서 설명하겠습니다.
 
 1. 맨 위 줄에 `package PGS`처럼 package 관련 줄을 삭제한다.
 
